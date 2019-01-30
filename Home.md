@@ -1,10 +1,7 @@
 # Developer Notes
 
-Page Links
+To the right contains links to individual team member's notes.→
 
-* [Home](</Ehkiden/cs499wiki/wiki/Home>)
-* Ryan Dishman
-* Eric Ford
-* Conner Hurst
-* Jared Rigdon
+### Note and Files
 
+> empty for now
