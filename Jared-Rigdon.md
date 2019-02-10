@@ -3,6 +3,7 @@
 ### Class Info
 Author: Jared Rigdon
 Class: CS 499 Section 002 Mr. Jeff Chartos
+Word Count: 220
 
 ### Project Info
 Project Name: Project 14 (AI Platform for Financial Market Behavior Using Tensorflow)
