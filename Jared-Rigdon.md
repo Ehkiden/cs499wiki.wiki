@@ -16,6 +16,10 @@ By using Tensorflow and previous financial data from a server, allow the AI plat
 Meeting 2/7/2019
 By Jared Rigdon
 
+James and Grahams set up the database server which contains the data we will use to test and train the AI.
+They also set up the git repo for us so we can house the source code and the results.
+A "cheat sheet" will be provided on slack for how to navigate the database and the essentials needed to get the proper data needed.
+
 Mainly some requirements and notes:
 * Accept any number of inputs
 * No computation time limit
