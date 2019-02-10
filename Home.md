@@ -1,6 +1,6 @@
 # Developer Notes
 
-To the right contains links to individual team member's notes.→
+To the right contains links to individual team member's notes (and general client meeting notes).→
 
 ### Note and Files
 
