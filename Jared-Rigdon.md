@@ -43,3 +43,7 @@ List of variable to test with in the beginning
 Discussed and worked on the Project Plan Assignment. First found and the very, very broad functions that we would have to work on and then created sub-functions for each one. As we worked on this, we also types/wrote down some risks that could occur during the development of the function and possible solutions to these risks.
 
 We are still working on a high level schedule for the project, which can be difficult to assess as there are only a few components, although major, that can be worked on separately without relying on another component to be completed.
+
+#### Team Meeting 2/19/2019
+
+Mainly discussed and planned who should do what parts for the project plan assignment. We divided the sections for the requirements document into what we thought as amount of work. So some people may have 1 or 2 more sections than another but may require less time complete.
