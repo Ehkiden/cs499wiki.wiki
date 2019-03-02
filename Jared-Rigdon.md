@@ -62,6 +62,6 @@ After finishing with the group assignment on friday and gave an update with the 
 
 #### Group Meeting 2/27/2019
 
-After meeting after the CS 499 class, we started to organize, plan out, and assign parts to do for the Architecture Assignment. 
-As we found out we are the first group to present on Monday, we made plans to schedule an appointment at presentationU(as it was required) and work on the "paper" assignment then working together before our appointment to create presentation slides.
+After meeting after the CS 499 class, we started to organize, plan out, and assign parts to do for the Architecture Assignment.<br/>
+As we found out we are the first group to present on Monday, we made plans to schedule an appointment at presentationU(as it was required) and work on the "paper" assignment then working together before our appointment to create presentation slides.<br/>
 We determined that (based on previous group examples) our program would consist of 4 main modules, the main python program file, the server, tensorflow library, and the tensorflow gui(to help visualize the data).
