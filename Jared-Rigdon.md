@@ -11,6 +11,7 @@ Client: ODDS/Don Fishback
 Team Number: 005
 Team Members: Eric Ford, Conner Hurst, Ryan Dishman, Jared Rigdon
 
+
 #### Project Intro
 By using Tensorflow and previous financial data from a server, allow the AI platform calculate and plot the predicted outcome based on past trends.
 
@@ -38,6 +39,8 @@ List of variable to test with in the beginning
 
 
 
+***
+
 #### Team Meeting 2/12/2019
 
 Discussed and worked on the Project Plan Assignment. First found and the very, very broad functions that we would have to work on and then created sub-functions for each one. As we worked on this, we also types/wrote down some risks that could occur during the development of the function and possible solutions to these risks.
@@ -49,6 +52,16 @@ We are still working on a high level schedule for the project, which can be diff
 
 Mainly discussed and planned who should do what parts for the project plan assignment. We divided the sections for the requirements document into what we thought as amount of work. So some people may have 1 or 2 more sections than another but may require less time complete.
 
+***
+
 #### Updates 2/25/2019
 
-After finishing with the group assignment on friday and gave an update with the Instructor, 
+After finishing with the group assignment on friday and gave an update with the Instructor, we determined what our next plan of action was for the Architecture Assignment.
+
+***
+
+#### Group Meeting 2/27/2019
+
+After meeting after the CS 499 class, we started to organize, plan out, and assign parts to do for the Architecture Assignment. 
+As we found out we are the first group to present on Monday, we made plans to schedule an appointment at presentationU(as it was required) and work on the "paper" assignment then working together before our appointment to create presentation slides.
+We determined that (based on previous group examples) our program would consist of 4 main modules, the main python program file, the server, tensorflow library, and the tensorflow gui(to help visualize the data).
