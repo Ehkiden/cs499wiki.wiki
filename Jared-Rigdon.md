@@ -77,9 +77,12 @@ After trying to get the connection to the clients database to work, we found out
 As we didnt have to attend the CS 499 class this day(3/20/2019) the group met up to discus what parts we need to do and in what order. It was decided that we would each work on 4 main sections prior to the tensorflow portion which involve:
 * The config/arguments parser - Jared - this is the code that runs when the program has just been executed and will parse the config file and the arguments passed in and performs the proper error checking.
 * The query container - Conner - a class method that builds up the desired query based on the config and arguments passed in and preps it for being sent to the database.
-* The server connection - Ryan - this receives the query built in the query container 
+* The server connection - Ryan - this receives the query built in the query container and sends it to the database server and receives the data. 
+* The dataset manager - Eric - the function is used to prep the received data from the server to be sent to the tensorflow library for training.
 
 
 #### Client Meeting 3/21/2019
 
-When meeting with the 
+When meeting with the clients, we showed them that we were able to recieve data from the server now.
+
+We also got a example query of what they would potentially search for. So we now have a query to start training the AI with and see some predicted results.
