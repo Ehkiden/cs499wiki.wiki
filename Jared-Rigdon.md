@@ -67,3 +67,19 @@ After meeting after the CS 499 class, we started to organize, plan out, and assi
 As we found out we are the first group to present on Monday, we made plans to schedule an appointment at presentationU(as it was required) and work on the "paper" assignment then working together before our appointment to create presentation slides.
 
 We determined that (based on previous group examples) our program would consist of 4 main modules, the main python program file, the server, tensorflow library, and the tensorflow gui(to help visualize the data).
+
+#### Periodic Development 3/11/19-3/15/19
+
+After trying to get the connection to the clients database to work, we found out that the problem was that they opened to required port locally on their end but not globally. So we were able to work with them to get the required port open to the campus subnet (128.163.x.x/16) and our personal home networks. Once opened, I was able to get the connecting to the database working properly and pulling the data we need successfully.
+
+#### Group Meeting 3/20/2019
+
+As we didnt have to attend the CS 499 class this day(3/20/2019) the group met up to discus what parts we need to do and in what order. It was decided that we would each work on 4 main sections prior to the tensorflow portion which involve:
+* The config/arguments parser - Jared - this is the code that runs when the program has just been executed and will parse the config file and the arguments passed in and performs the proper error checking.
+* The query container - Conner - a class method that builds up the desired query based on the config and arguments passed in and preps it for being sent to the database.
+* The server connection - Ryan - this receives the query built in the query container 
+
+
+#### Client Meeting 3/21/2019
+
+When meeting with the 
