@@ -107,10 +107,8 @@ We plan to meet later today and work on the project together so hopefully we can
 From what I recall from the latest client meeting, we are planning to normalize the data we are going to put into tensorflow by making them a percentile based scale. This would allow use to make the data always fall into a standard rate of 100-0 rate instead of high outliers causing the data to become obstructed. 
 
 Current config format layout will be in a standard .txt file and contain the following info:
-<query>
-<variable 1>
-<variable 2>
-.
-.
-.
-<variable n>
+1. query
+2. variable 1
+3. variable 2
+4. variable 3
+and so on
