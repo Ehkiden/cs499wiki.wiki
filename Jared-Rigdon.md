@@ -91,3 +91,26 @@ As we didnt have to attend the CS 499 class this day(3/20/2019) the group met up
 When meeting with the clients, we showed them that we were able to recieve data from the server now.
 
 We also got a example query of what they would potentially search for. So we now have a query to start training the AI with and see some predicted results.
+
+***
+
+#### Dev update for 3/21/2019 to 4/7/2019
+
+Finally have a solid foundation for the config file. So the config file will hold the entire search query on one line and then each subsequent line will contain the variables they are looking for.
+
+Over the course of the past client meetings we began to discuss what they want to look for and what is needed in order to get the desired results. Personally I am still confused on what they are wanting the output to be and that the initial output of the project has changed from finding the predicted option output to using tensorflow to find the predicted output on some variables from a query. 
+
+Still waiting on the others to actually commit their portions to the git repo. I'm not sure if its just not ready for if classes have them caught up. 
+
+We plan to meet later today and work on the project together so hopefully we can finally get the data into the tensorflow because we are running out of time.
+
+From what I recall from the latest client meeting, we are planning to normalize the data we are going to put into tensorflow by making them a percentile based scale. This would allow use to make the data always fall into a standard rate of 100-0 rate instead of high outliers causing the data to become obstructed. 
+
+Current config format layout will be in a standard .txt file and contain the following info:
+<query>
+<variable 1>
+<variable 2>
+.
+.
+.
+<variable n>
