@@ -112,3 +112,5 @@ Current config format layout will be in a standard .txt file and contain the fol
 3. variable 2
 4. variable 3
 and so on
+
+Completed some argument test cases ensuring that the date are inside the valid range and then checking that the config file provided can be found and read.
