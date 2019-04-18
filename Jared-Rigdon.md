@@ -142,3 +142,11 @@ Some notes and limitations for the program itself:
 * We also hard coded the variables from the test query but it should be easy enough to make them dynamic.
 
 ***
+
+#### Client Meeting 4/18/2019
+
+After meeting with the client and showing them our current output, they seemed to be pretty impressed by it. 
+
+We also let them know that the current output only predicts the same time frame as the chosen test data. We do plan to implement the future prediction portion of the product after tomorrow's presentation to avoid any accidental hiccups or errors we may create/run into.
+
+***
