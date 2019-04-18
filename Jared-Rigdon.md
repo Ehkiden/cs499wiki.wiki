@@ -136,3 +136,9 @@ Almost the same day that we had to turning out coding assignment, we found anoth
 So, as of today (4/18/2019), we are going to be meeting with the client and show our results and see if this is roughly what they are looking for.
 
 Some notes and limitations for the program itself:
+* If we use an eq id that little to no results for the variables and total return, then an error will be displayed but does not crash the program.
+* As of 4/18/2019, we are not able to predict any future values beyond the the test data used from the query but will plan to try and implement this after tomorrow's presentation.
+* Due to the above bullet, the "duration" and the "when to predict" options are not actually used in anything until we have the future prediction working.
+* We also hard coded the variables from the test query but it should be easy enough to make them dynamic.
+
+***
