@@ -114,3 +114,25 @@ Current config format layout will be in a standard .txt file and contain the fol
 and so on
 
 Completed some argument test cases ensuring that the date are inside the valid range and then checking that the config file provided can be found and read.
+
+***
+
+#### Dev update for 4/7/2019 to 4/18/2019
+
+So I think we all pretty much understand what we are looking for when it comes to the output we are trying to find for the client. Previously we(I, at least) thought they were looking for the predicted value of the variables being passed in. But after discussing with one another and looking at the prediction precision excel sheet the client sent us, we came to conclude they are wanting to find the total return prediction of that eq id and using the variables passed as features to test/train against.
+
+To confirm this, we altered the test query they sent to also return the total return. So by default, we expect to have the total return and the date to be returned along with the variables.
+
+After modifying the query, I exported the results of that query to an application called Splunk(which i use for work, but a local free version). I did this because there is an app available for Splunk for machine learning which so happens to use Tensorflow ( I know this because I went through python scripts that came with it hehe) for its linear regression prediction. Once I ran the model it made, I saw that this was in fact the output we are looking for.
+
+After sharing the results with the team, we had a better understanding with what we needed to find and how to present it.
+
+There was a set back in our production as one of our team members kinda when MIA on us. Since he was responsible for the dataset portion right before we send it to Tensorflow for training and prediction, we did have to learn his part and get Tensorflow to output something at least. To this, we all agreed that we are also in part to blame for not also putting enough effort to learn more about the Tensorflow process and requirements for the datasets.
+
+After a straight weekend of trying to learn Tensorflow, we were finally able to get the Tensorboard application to successfully display something.
+
+Almost the same day that we had to turning out coding assignment, we found another method that allowed us to get better performance and more understandable output of the data. 
+
+So, as of today (4/18/2019), we are going to be meeting with the client and show our results and see if this is roughly what they are looking for.
+
+Some notes and limitations for the program itself:
